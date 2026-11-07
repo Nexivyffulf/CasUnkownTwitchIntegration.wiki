@@ -15,68 +15,68 @@ All text can be localized and will try to read from the localization file.
 ### Events
 These are what I plan to add can happen.
 
-Give Saturation
-Give Hydration
-Lower Sickness
-Gain Weight
-Toggle Unchipped
+* Give Saturation
+* Give Hydration
+* Lower Sickness
+* Gain Weight
+* Toggle Unchipped
 
-Give Random Container
-Give Random Opiate
-Give Random Medical Equipment
-Give Random Loot
-Give Random Tool
+* Give Random Container
+* Give Random Opiate
+* Give Random Medical Equipment
+* Give Random Loot
+* Give Random Tool
 
-Play Mine Trigger
-Play Sound Cannon
-Play Death Drones
+* Play Mine Trigger
+* Play Sound Cannon
+* Play Death Drones
 
-Randomize Item Names
-Randomize Item Sprites
-Randomize Liquid Colours
-Randomize Moodles
-Shuffle Inventory
+* Randomize Item Names
+* Randomize Item Sprites
+* Randomize Liquid Colours
+* Randomize Moodles
+* Shuffle Inventory
 
-Spawn Crate
-Spawn Medical Crate
-Spawn Drop Pod
+* Spawn Crate
+* Spawn Medical Crate
+* Spawn Drop Pod
 
-Random Teleport
-Random Teleport Upwards
-Random Teleport Downwards
+* Random Teleport
+* Random Teleport Upwards
+* Random Teleport Downwards
 
-Make The Caves Warmer
-Make The Caves Colder
+* Make The Caves Warmer
+* Make The Caves Colder
 
-Swap Random 2 Liquid Effects (says the name of one of them)
-Spawn Pi Pod (displays digits of Pi required instead of code)
-Soupify (turns a random limb into soup for you)
-Evil Fent (spawns a random spider disguised as a fent syringe)
-Spawn Bees (spawns a swarm of ticks that look like bees)
-Short Sighted (zooms camera in)
+* Swap Random 2 Liquid Effects (says the name of one of them)
+* Spawn Pi Pod (displays digits of Pi required instead of code)
+* Soupify (turns a random limb into soup for you)
+* Evil Fent (spawns a random spider disguised as a fent syringe)
+* Spawn Bees (spawns a swarm of ticks that look like bees)
+* Short Sighted (zooms camera in)
 
-Die
-Explode
-Cardiac Arrest
-Remove Random Limb
-Stab
-Drop Items
-Trip
-Random Brain Damage Effect
-Hemothorax
-Stroke
-Injure
-Heal
-Regain Limbs
-Give Horror
+* Die
+* Explode
+* Cardiac Arrest
+* Remove Random Limb
+* Stab
+* Drop Items
+* Trip
+* Random Brain Damage Effect
+* Hemothorax
+* Stroke
+* Injure
+* Heal
+* Regain Limbs
+* Give Horror
 
 (custom options)
-Give X Item
-Apply X Effect
-Spawn X At Feet
-Spawn X Nearby
-Run X Command
-Random Of X Events
+* Give X Item
+* Apply X Effect
+* Spawn X At Feet
+* Spawn X Nearby
+* Run X Command
+* Random Of X Events
 
 
 Some of these are redundant with the custom options available, but it will be easier to set up them if wanted. For the custom, redeems will input X, and polls will have them configured. If you have any ideas for more, please feel free to post it in Discussions.
